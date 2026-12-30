@@ -6,7 +6,7 @@
 
 ## 💡 Prerequisites
 
-A Linux based OS with [bluez](https://www.bluez.org/) installed.
+A Linux based OS with [bluez](https://github.com/bluez/bluez) installed.
 
 > [!NOTE]
 > You might need to install [nerdfonts](https://www.nerdfonts.com/) for the icons to be displayed correctly.
